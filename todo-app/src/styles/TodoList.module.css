@@ -1,0 +1,54 @@
+.listWrapper {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.addRow {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 12px 16px;
+  border: none;
+  border-bottom: 1px solid #e6e6e6;
+  background: #f9f9f9;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-top: 1px solid #e6e6e6;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.done {
+  text-decoration: line-through;
+  color: #777;
+}
+
+.arrow {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.empty {
+  padding: 24px;
+  text-align: center;
+  color: #666;
+}
